@@ -1,6 +1,6 @@
 # PhoneBox AI 2.0
 
-A local-first system dashboard inspired by PhoneBox. It shows CPU, memory, GPU and network readings, a resource timeline, a session brief, rule-based smart insights, and a question box for the latest snapshot.
+A local-first system dashboard inspired by PhonePanal. It shows CPU, memory, GPU and network readings, a resource timeline, a session brief, rule-based smart insights, and a question box for the latest snapshot.
 
 ## Open the dashboard
 
